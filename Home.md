@@ -10,4 +10,20 @@ The [**LegacyCore** plugin](https://github.com/NarutoLegacy/LegacyCore) has its 
 
 ## Permissions:
 
-...
+- You can edit permissions with LuckPermissions using the `/lp user (player) permission` command, and their permission groups using the `/lp user (player) parent` command.
+- You are recommended to edit permissions, name prefixes and suffixes using the web editor through `/lp editor`.
+- Some permission groups are ordered in permission tracks. For instance, all staff can be `junior-(staff)`, `(staff)` and `senior-(staff)`, and those three variants of the group are merged into a `(staff)` named track (e.g. `builder`). You can promote or demote users within existing tracks instead of removing a lower group and giving them a higher ground, or the reverse, by using `/lp user (player) promote/demote (track)`.
+
+
+## Clans:
+
+### To give clans:
+
+
+. . .
+
+### To remove clans:
+
+Run:
+- `/c forget (user) *`
+- `/c reload (user)`
