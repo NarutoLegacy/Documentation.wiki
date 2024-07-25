@@ -17,13 +17,21 @@ The [**LegacyCore** plugin](https://github.com/NarutoLegacy/LegacyCore) has its 
 
 ## Clans:
 
+### Ranks:
+- `passive`/`awakening`
+- `academy`
+- `genin1`
+- `genin2`
+- `chuunin`
+- `jounin`
+
+
 ### To give clans:
+- <code>/lp user (user) permission set magicspells.grant.(clan)-[(rank)](#ranks)</code> (e.g. `nara-academy`)
+- `/c reload (user)`
 
-
-. . .
 
 ### To remove clans:
-
-Run:
+- <code>/lp user (user) permission unset magicspells.(clan)-[(rank)](#ranks)</code> (e.g. `nara-academy`)
 - `/c forget (user) *`
 - `/c reload (user)`
